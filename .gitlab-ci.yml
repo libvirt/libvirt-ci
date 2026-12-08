@@ -322,13 +322,6 @@ x86_64-check-debian-sid:
     IMAGE: docker.io/library/debian:sid-slim
     NAME: debian-sid
 
-x86_64-check-fedora-43:
-  extends: .check_container_template
-  variables:
-    <<: *dnf_dry_run_command
-    IMAGE: registry.fedoraproject.org/fedora:43
-    NAME: fedora-43
-
 x86_64-check-fedora-44:
   extends: .check_container_template
   variables:
