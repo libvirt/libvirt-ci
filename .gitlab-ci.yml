@@ -336,6 +336,13 @@ x86_64-check-fedora-44:
     IMAGE: registry.fedoraproject.org/fedora:44
     NAME: fedora-44
 
+x86_64-check-fedora-45:
+  extends: .check_container_template
+  variables:
+    <<: *dnf_dry_run_command
+    IMAGE: registry.fedoraproject.org/fedora:45
+    NAME: fedora-45
+
 x86_64-check-fedora-rawhide:
   extends: .check_container_template
   allow_failure: true
