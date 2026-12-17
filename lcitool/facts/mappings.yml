@@ -40,7 +40,7 @@
 #   - CentOS7
 #   - Debian9
 #   - FedoraRawhide
-#   - OpenSUSELeap15
+#   - OpenSUSELeap16
 #
 # and so on.
 #
@@ -185,7 +185,6 @@ mappings:
     CentOS:
     FreeBSD: py312-black
     OpenBSD: py3-black
-    OpenSUSELeap15:
 
   brlapi:
     deb: libbrlapi-dev
@@ -367,7 +366,6 @@ mappings:
     CentOS: systemtap-sdt-devel
     OpenSUSE: systemtap-dtrace
     AlmaLinux9: systemtap-sdt-devel
-    OpenSUSELeap15: systemtap-sdt-devel
     cross-policy-default: foreign
 
   dwarves:
@@ -697,7 +695,6 @@ mappings:
     rpm: java-25-openjdk-headless
     MacOS: openjdk
     Debian12: openjdk-17-jdk-headless
-    OpenSUSELeap15: java-21-openjdk-headless
 
   jna:
     default: jna
@@ -840,7 +837,6 @@ mappings:
     AlmaLinux:
     CentOS:
     OpenSUSE:
-    OpenSUSELeap15: libcmpiutil-devel
 
   libconfig:
     default: libconfig
@@ -968,7 +964,6 @@ mappings:
     deb: liblzma-dev
     Fedora: xz-static
     OpenSUSE:
-    OpenSUSELeap15: xz-static-devel
     cross-policy-default: foreign
 
   libnfs:
@@ -1226,7 +1221,6 @@ mappings:
     apk: libxdp-dev
     deb: libxdp-dev
     rpm: libxdp-devel
-    OpenSUSELeap15:
     cross-policy-default: foreign
 
   libxslt:
@@ -1275,7 +1269,6 @@ mappings:
     rpm: lua-devel
     MacOS: lua
     OpenSUSE: lua54-devel
-    OpenSUSELeap15: lua-devel
 
   lvm2:
     default: lvm2
@@ -1479,7 +1472,6 @@ mappings:
     pkg: perl5
     rpm: perl-Archive-Tar
     OpenSUSE: perl
-    OpenSUSELeap15: perl-Archive-Tar
 
   perl-CPAN-Changes:
     deb: libcpan-changes-perl
@@ -1609,7 +1601,6 @@ mappings:
     pkg: p5-Test-Harness
     rpm: perl-Test-Harness
     OpenSUSE: perl
-    OpenSUSELeap15: perl-Test-Harness
 
   perl-Test-LWP-UserAgent:
     deb: libtest-lwp-useragent-perl
@@ -1757,7 +1748,6 @@ mappings:
     FreeBSD: py312-build
     MacOS: python-build
     OpenBSD: py3-build
-    OpenSUSELeap15:
 
   python3-dbus:
     default: python3-dbus
@@ -2016,7 +2006,6 @@ mappings:
     rpm: sdl2-compat-devel
     AlmaLinux: SDL2-devel
     CentOS: SDL2-devel
-    OpenSUSELeap15: libSDL2-devel
     OpenSUSELeap16: libSDL2-devel
     cross-mingw32-rpm: mingw32-SDL2
     cross-mingw64-rpm: mingw64-SDL2
@@ -2141,7 +2130,6 @@ mappings:
     deb: systemtap-sdt-dev
     rpm: systemtap-sdt-devel
     OpenSUSE: systemtap-headers
-    OpenSUSELeap15: systemtap-sdt-devel
     cross-policy-default: foreign
 
   tar:

@@ -150,7 +150,7 @@ targets:
       - arch: mingw32
       - arch: mingw64
 
-  opensuse-leap-15:
+  opensuse-leap-16:
     jobs:
       - arch: x86_64
 

@@ -210,7 +210,7 @@ Usage examples
 
 
 - To access interactive shell with ``$DATADIR`` and ``$SCRIPT`` in the ``PWD``
-  in a *opensuse-leap-15* image with *libvirt-go* dependencies installed on it with
+  in a *opensuse-leap-16* image with *libvirt-go* dependencies installed on it with
   environment variable ``FOO=bar`` with user *1000* using *podman* engine.
 
   First, we need to build the actual container image to be able to run any
@@ -218,7 +218,7 @@ Usage examples
   ::
 
       lcitool container build \
-          --projects libvirt-go --target opensuse-leap-15
+          --projects libvirt-go --target opensuse-leap-16
 
 
   When the image is ready, we can proceed with running the workload
@@ -227,7 +227,7 @@ Usage examples
       lcitool container shell \
           --workload-dir $DATADIR --script $SCRIPT \
           --env FOO=baz --user 1000 \
-          lcitool.opensuse-leap-15
+          lcitool.opensuse-leap-16
 
 
 - To access interactive shell with ``$SCRIPT`` in the ``PWD`` in a

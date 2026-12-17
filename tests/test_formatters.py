@@ -44,10 +44,10 @@ scenarios = [
     ),
     pytest.param(
         "libvirt-go-xml-module",
-        "opensuse-leap-15",
+        "opensuse-leap-16",
         "x86_64",
         None,
-        id="libvirt-go-xml-module-opensuse-leap-15",
+        id="libvirt-go-xml-module-opensuse-leap-16",
     ),
     pytest.param(
         "libvirt-go-xml-module",
