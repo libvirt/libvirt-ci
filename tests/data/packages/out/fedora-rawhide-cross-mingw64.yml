@@ -67,6 +67,7 @@ native:
 - codespell
 - compiler-rt
 - coreutils
+- cpio
 - cpp
 - cppi
 - ctags

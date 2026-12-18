@@ -50,6 +50,7 @@ native:
 - codespell
 - coreutils
 - cpanminus
+- cpio
 - cppi
 - ctags
 - curl

@@ -138,6 +138,7 @@ native:
 - codespell
 - coreutils
 - cpanminus
+- cpio
 - cpp
 - dbus
 - debianutils

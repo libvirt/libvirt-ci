@@ -36,6 +36,7 @@ native:
 - cloud-init
 - codespell
 - coreutils
+- cpio
 - cpp
 - cppi
 - ctags

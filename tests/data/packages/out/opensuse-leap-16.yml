@@ -37,6 +37,7 @@ native:
 - cloud-init
 - codespell
 - coreutils
+- cpio
 - cpp
 - ctags
 - cyrus-sasl-devel

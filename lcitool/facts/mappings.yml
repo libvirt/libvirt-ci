@@ -293,6 +293,10 @@ mappings:
     AlmaLinux:
     CentOS:
 
+  cpio:
+    default: cpio
+    pkg: gcpio
+
   cpp:
     default: cpp
     apk: gcc

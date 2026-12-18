@@ -38,6 +38,7 @@ native:
 - cloud-utils-growpart
 - compiler-rt
 - coreutils-single
+- cpio
 - cpp
 - ctags
 - cyrus-sasl-devel

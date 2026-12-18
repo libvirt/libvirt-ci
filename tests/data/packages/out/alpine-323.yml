@@ -45,6 +45,7 @@ native:
 - cloud-utils-growpart
 - cmocka-dev
 - coreutils
+- cpio
 - ctags
 - curl-dev
 - cyrus-sasl-dev

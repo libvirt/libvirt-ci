@@ -31,6 +31,7 @@ native:
 - e2fsprogs
 - e2fsprogs-libuuid
 - expect
+- gcpio
 - gdb
 - gdiff
 - gdk-pixbuf2

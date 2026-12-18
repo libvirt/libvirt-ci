@@ -38,6 +38,7 @@ native:
 - flex
 - fusefs-libs
 - fusefs-libs3
+- gcpio
 - gdb
 - gdk-pixbuf2
 - gettext
